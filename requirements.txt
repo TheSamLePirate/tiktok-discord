@@ -1,0 +1,4 @@
+TikTokLive
+discord.py
+Pillow
+python-dotenv
